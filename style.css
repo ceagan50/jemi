@@ -1,0 +1,106 @@
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Verdana;
+}
+
+/* Body Layout */
+body {
+    background-color: #eef2f7;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* HEADER */
+header {
+    background: #1e40af;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 26px;
+}
+
+header p {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* MAIN CONTENT */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* FORM CONTAINER */
+.students {
+    background: white;
+    padding: 25px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* INPUT FIELDS */
+.students input,
+.students select,
+.students textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* TEXTAREA */
+.students textarea {
+    height: 90px;
+    resize: vertical;
+}
+
+/* BUTTONS */
+.students button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background: #1e40af;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-right: 8px;
+}
+
+.students button:hover {
+    background: #162c8a;
+}
+
+/* FOOTER */
+footer {
+    background: #0f172a;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 500px) {
+    .students {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+}
